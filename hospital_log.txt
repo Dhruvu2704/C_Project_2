@@ -1,0 +1,38 @@
+[01-12-2025 02:15:33] Added Doctor (ID: 1, Name: abhay
+)
+[01-12-2025 02:15:50] Added Doctor (ID: 2, Name: abhinav
+)
+[01-12-2025 02:16:12] Added Doctor (ID: 3, Name: aryan
+)
+[01-12-2025 02:16:33] Added Doctor (ID: 3, Name: 
+)
+[01-12-2025 02:16:56] Edited Doctor (ID: 4)
+[01-12-2025 02:20:44] Edited Doctor (ID: 7)
+[01-12-2025 02:20:51] Edited Doctor (ID: 8)
+[01-12-2025 02:20:59] Edited Doctor (ID: 9)
+[01-12-2025 02:21:17] Edited Doctor (ID: 5)
+[01-12-2025 02:21:29] Edited Doctor (ID: 6)
+[01-12-2025 02:21:38] Edited Doctor (ID: 1)
+[01-12-2025 02:21:58] Edited Doctor (ID: 7)
+[01-12-2025 02:22:10] Edited Doctor (ID: 2)
+[01-12-2025 02:22:21] Edited Doctor (ID: 8)
+[01-12-2025 02:23:19] Edited Doctor (ID: 3)
+[01-12-2025 02:23:35] Edited Doctor (ID: 8)
+[01-12-2025 02:23:57] Edited Doctor (ID: 5)
+[01-12-2025 02:24:12] Edited Doctor (ID: 6)
+[01-12-2025 02:24:40] Edited Doctor (ID: 7)
+[01-12-2025 02:24:57] Displayed all patients list
+[01-12-2025 02:25:50] Added Patient (ID: 2, Name: bobby
+)
+[01-12-2025 02:26:31] Added Patient (ID: 3, Name: anjali
+)
+[01-12-2025 02:26:35] Displayed all patients list
+[01-12-2025 02:26:49] Edited Patient (ID: 1)
+[01-12-2025 02:26:54] Displayed all patients list
+[01-12-2025 02:27:14] Viewed Appointment (ID: 1)
+[01-12-2025 02:27:51] Booked Appointment (ID: 2, PatientID: 2, DoctorID: 2, Date: 25/10/25)
+[01-12-2025 02:27:55] Displayed all appointments list
+[01-12-2025 02:28:07] Cancelled Appointment (ID: 1)
+[01-12-2025 02:28:12] Displayed all appointments list
+[01-12-2025 02:28:36] Booked Appointment (ID: 1, PatientID: 1, DoctorID: 1, Date: 28/07/16)
+[01-12-2025 02:28:42] Displayed all appointments list
